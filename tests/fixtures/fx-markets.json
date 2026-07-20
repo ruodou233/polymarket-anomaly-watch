@@ -1,0 +1,9 @@
+[
+  {"question": "Will Nvidia hit $6T market cap by 2027?", "slug": "m1-nvidia-6t", "outcomePrices": "[\"0.45\",\"0.55\"]", "oneDayPriceChange": 0.10, "volume24hr": 120000, "liquidity": 500000},
+  {"question": "Will OpenAI release GPT-6 this year?", "slug": "m2-openai-gpt6", "outcomePrices": "[\"0.30\",\"0.70\"]", "oneDayPriceChange": -0.06, "volume24hr": 8000, "liquidity": 40000},
+  {"question": "Will it rain in Paris on Friday?", "slug": "m3-paris-rain", "outcomePrices": "[\"0.50\",\"0.50\"]", "oneDayPriceChange": 0.06, "volume24hr": 3000, "liquidity": 9000},
+  {"question": "Will the 2024 winner be certified?", "slug": "m4-pinned-old", "outcomePrices": "[\"0.995\",\"0.005\"]", "oneDayPriceChange": 0.12, "volume24hr": 0, "liquidity": 100},
+  {"question": "Will Anthropic raise at $500B valuation?", "slug": "m5-anthropic-500b", "outcomePrices": "[\"0.25\",\"0.75\"]", "oneDayPriceChange": "0.12", "volume24hr": "5000", "liquidity": 30000},
+  {"question": "Which chip vendor leads AI accelerators in 2027?", "slug": "m6-chip-race", "outcomePrices": "[\"0.20\",\"0.30\",\"0.50\"]", "oneDayPriceChange": 0.09, "volume24hr": 0, "liquidity": 15000},
+  {"question": "Broken row without price change", "slug": "m11-no-change", "outcomePrices": "[\"0.40\",\"0.60\"]", "oneDayPriceChange": null, "volume24hr": 500, "liquidity": 2000}
+]

@@ -1,0 +1,15 @@
+{
+  "events": [
+    {
+      "title": "OpenAI acquisition talks",
+      "slug": "openai-acquisition-talks",
+      "markets": [
+        {"question": "Will the deal close before Q4?", "slug": "m7-deal-close", "outcomePrices": "[\"0.35\",\"0.65\"]", "oneDayPriceChange": 0.06, "volume24hr": 2000, "liquidity": 12000, "eventSlug": "openai-acquisition-talks", "eventTitle": "OpenAI acquisition talks"},
+        {"question": "Will Nvidia hit $6T market cap by 2027?", "slug": "m1-nvidia-6t", "outcomePrices": null, "oneDayPriceChange": 0.01, "volume24hr": null, "liquidity": null, "eventSlug": "nvidia-market-cap", "eventTitle": "Nvidia market cap milestones"}
+      ]
+    }
+  ],
+  "markets": [
+    {"question": "Will semiconductor tariffs pass in 2026?", "slug": "m9-chip-tariff", "outcomePrices": "[\"0.55\",\"0.45\"]", "oneDayPriceChange": 0.09, "volume24hr": 7000, "liquidity": 22000, "eventSlug": null, "eventTitle": null}
+  ]
+}
