@@ -1,4 +1,6 @@
-# polymarket-anomaly-watch
+# 科技情报与市场异动｜Tech Trends & Polymarket Monitoring
+
+Monitor Polymarket anomalies, GitHub trends, and App Store rankings for a daily tech briefing.
 
 想跟上科技圈的新动静，又不想每天花时间刷一圈榜单？接上调度，每天醒来就有一份科技情报：Polymarket 科技与社会市场异动、GitHub 每日热榜、App Store 中美双区付费榜和畅销榜变动，AI 替你盯着。脚本负责抓取、对比和筛选，Agent 查背景、写报告，你挑感兴趣的往下看。
 
