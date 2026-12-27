@@ -53,6 +53,22 @@ bash tests/run-tests.sh
 - `SKILL.md` — 给 Agent 执行的完整任务说明（判定标准、报告结构、模型路由、失败处理等）
 - `tests/` — 上述脚本的自测用例（fixture 数据均为合成测试数据，不含真实市场/应用信息）
 
+<!-- skill-support -->
+<a id="skill-help"></a>
+
+## 需要帮忙，或想给我提个建议？
+
+我是错误乱码。这个技能免费分享给你。
+
+哪次提醒你点开才发现是老消息？给我一个标题或公开链接就好。
+
+遇到困难或想提建议，可以[在 GitHub 公开留言](https://github.com/ruodou233/polymarket-anomaly-watch/issues/new)，也欢迎直接提 PR。哪怕只留一句话也行。不用 GitHub 的话，在小红书找「错误乱码」、微信公众号找「能工智人错误乱码」，或在 B 站找「若逗道人」。
+
+不知道怎么写，就跟助手说“帮我把刚才的问题整理成给作者的留言”。先看草稿，删掉隐私再发送。只在聊天里说，我还收不到。
+
+**[查看版本](https://github.com/ruodou233/polymarket-anomaly-watch/tags)** · [更新说明](https://github.com/ruodou233/polymarket-anomaly-watch/releases)　想让助手用时自动检查，可以说“以后用这个技能时，允许检查 GitHub 上的新版”。支持运行 Python 3.9+ 的助手可用技能目录里的 `python3 -I scripts/skill_update.py --online` 读取本仓库的公开版本清单，结果按仓库在本机缓存 24 小时。GitHub 能看到请求来源，脚本不上传对话或本地文件，也不会安装更新。可以说“以后不用提示，也不要检查更新”。模型或外部服务可能另行收费。
+<!-- /skill-support -->
+
 ## License
 
 MIT，见 [LICENSE](./LICENSE)。
