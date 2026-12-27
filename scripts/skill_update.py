@@ -11,7 +11,7 @@ import urllib.request
 
 REPO = "ruodou233/polymarket-anomaly-watch"
 SKILL = "polymarket-anomaly-watch"
-LOCAL = "v2026.12.28"
+LOCAL = "v2026.12.28.1"
 TTL = 86400
 
 
